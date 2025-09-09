@@ -39,3 +39,25 @@
 
       <button type="submit">إرسال</button>
     </form>
+  </section>
+
+  <footer>
+    <p>© 2025 نادي الذكاء الاصطناعي - جامعة شقراء</p>
+  </footer>
+
+  <script>
+    // إرسال البيانات عبر EmailJS
+    document.getElementById("register-form").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      emailjs.sendForm("service_vmdwoh8", "template_z67w08", this)
+        .then(function() {
+          alert("✅ تم إرسال بياناتك بنجاح!");
+          document.getElementById("register-form").reset();
+        }, function(error) {
+          alert("❌ حصل خطأ: " + JSON.stringify(error));
+        });
+    });
+  </script>
+</body>
+</html>
