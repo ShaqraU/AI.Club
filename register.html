@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>التسجيل - نادي الذكاء الاصطناعي</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- ربط مكتبة EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init("L4USimRealTWMrKSh");
+    })();
+  </script>
+</head>
+<body>
+  <header>
+    <h1>التسجيل في نادي الذكاء الاصطناعي</h1>
+    <p>املأ بياناتك للانضمام</p>
+  </header>
+
+  <section class="card">
+    <form id="register-form">
+      <label for="from_name">الاسم الكامل:</label><br>
+      <input type="text" id="from_name" name="from_name" required><br><br>
+
+      <label for="student_id">الرقم الجامعي:</label><br>
+      <input type="text" id="student_id" name="student_id" required><br><br>
+
+      <label for="from_email">البريد الجامعي:</label><br>
+      <input type="email" id="from_email" name="from_email" required><br><br>
+
+      <label for="major">التخصص:</label><br>
+      <input type="text" id="major" name="major" required><br><br>
+
+      <button type="submit">إرسال</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 نادي الذكاء الاصطناعي - جامعة شقراء</p>
+  </footer>
+
+  <script>
+    document.getElementById("register-form").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      emailjs.sendForm("service_vmdwoh8", "template_z67w08", this)
+        .then(function() {
+          alert("✅ تم إرسال بياناتك بنجاح!");
+          document.getElementById("register-form").reset();
+        }, function(error) {
+          alert("❌ حصل خطأ: " + JSON.stringify(error));
+        });
+    });
+  </script>
+</body>
+</html>

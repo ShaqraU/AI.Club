@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  color: #fff;
+  background: #000; /* Total Black */
+  overflow-x: hidden;
+}
+
+/* الخلفية المتحركة */
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  top: 0;
+  left: 0;
+}
+
+/* الهيدر */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: rgba(0, 105, 62, 0.7); /* Deep Green شفاف */
+  border-bottom: 2px solid #014d40; /* Mystic Teal */
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #ccffcc; /* Minty Fresh */
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #9dffb0; /* Minty Fresh غامق */
+}
+
+/* الكروت */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 25px;
+  margin: 30px auto;
+  max-width: 700px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+.card h2 {
+  color: #9dffb0; /* Minty Fresh */
+}
+
+.card p {
+  color: #e0ffe0;
+  line-height: 1.8;
+}
+
+/* الفوتر */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(1, 77, 64, 0.9); /* Mystic Teal */
+  color: #ccffcc;
+  margin-top: 50px;
+}
+/* كرت قابل للنقر */
+.link-card { cursor: pointer; transition: transform .15s, box-shadow .15s; }
+.link-card:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(0,0,0,.7); }
+
+/* قائمة المتطلبات */
+.req { 
+  list-style: disc; 
+  text-align: right; 
+  margin: 0 auto 16px; 
+  padding-inline-start: 24px; 
+  max-width: 520px; 
+  color: #e0ffe0; 
+}
+
+/* زر كرابط */
+a.button {
+  display: inline-block;
+  background: #00693e;          /* Deep Green */
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background .2s;
+}
+a.button:hover { background: #014d40; } /* Mystic Teal */
