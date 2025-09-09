@@ -9,7 +9,8 @@
   <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
   <script>
     (function(){
-      emailjs.init("L4USimRealTWMrKSh");
+      // استبدل هذا بالمفتاح العام (Public Key) من حسابك في EmailJS
+      emailjs.init("🔑_اكتب_هنا_الببلك_كي");
     })();
   </script>
 </head>
@@ -21,38 +22,20 @@
 
   <section class="card">
     <form id="register-form">
-      <label for="from_name">الاسم الكامل:</label><br>
-      <input type="text" id="from_name" name="from_name" required><br><br>
+      <label for="name">الاسم الكامل:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
 
       <label for="student_id">الرقم الجامعي:</label><br>
       <input type="text" id="student_id" name="student_id" required><br><br>
 
-      <label for="from_email">البريد الجامعي:</label><br>
-      <input type="email" id="from_email" name="from_email" required><br><br>
+      <label for="email">البريد الجامعي:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
 
       <label for="major">التخصص:</label><br>
       <input type="text" id="major" name="major" required><br><br>
 
+      <label for="phone">رقم الجوال:</label><br>
+      <input type="text" id="phone" name="phone" required><br><br>
+
       <button type="submit">إرسال</button>
     </form>
-  </section>
-
-  <footer>
-    <p>© 2025 نادي الذكاء الاصطناعي - جامعة شقراء</p>
-  </footer>
-
-  <script>
-    document.getElementById("register-form").addEventListener("submit", function(event) {
-      event.preventDefault();
-
-      emailjs.sendForm("service_vmdwoh8", "template_z67w08", this)
-        .then(function() {
-          alert("✅ تم إرسال بياناتك بنجاح!");
-          document.getElementById("register-form").reset();
-        }, function(error) {
-          alert("❌ حصل خطأ: " + JSON.stringify(error));
-        });
-    });
-  </script>
-</body>
-</html>
